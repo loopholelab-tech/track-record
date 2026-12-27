@@ -7,11 +7,11 @@
 Every coin our system calls in its Tracker channel. The time, the market cap at the call, and what happened next.
 No edits after the fact, no cherry picking: the full list is in [calls.csv](calls.csv).
 
-**659 calls** · **192 hit 2x** · **41 hit 5x** · **8 hit 10x**
+**660 calls** · **194 hit 2x** · **42 hit 5x** · **9 hit 10x**
 
 🏆 Best call so far: **PRECIOUS**, called at 567k, peaked at **15.7x**
 
-<sub>2026-11-22 to 2026-12-27 · times in UTC · updated 2026-12-27 15:17 UTC</sub>
+<sub>2026-11-22 to 2026-12-27 · times in UTC · updated 2026-12-27 16:17 UTC</sub>
 
 </div>
 
@@ -31,13 +31,13 @@ The 15 biggest runs after the call.
 | 🚀 | **[CLANKER](https://loopholelab.tech/coin/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY)** | 2026-12-17 09:35 | 118k | **11.5x** | Breakout Board |
 | 🚀 | **[MEOWCIA](https://loopholelab.tech/coin/rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump)** | 2026-12-23 15:52 | 1.13M | **11.3x** | Setup Armed |
 | 🚀 | **[BEIGHTS](https://loopholelab.tech/coin/8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump)** | 2026-12-14 18:53 | 246k | **10.7x** | Breakout Board |
+| 🚀 | **[CLARUS](https://loopholelab.tech/coin/AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U)** | 2026-12-23 14:12 | 99k | **10.7x** | Breakout Board |
 | 🔥 | **[PARTY](https://loopholelab.tech/coin/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump)** | 2026-12-17 12:54 | 53k | **10.0x** | Breakout Board |
 | 🔥 | **[Snape](https://loopholelab.tech/coin/4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump)** | 2026-12-26 23:34 | 38k | **9.7x** | Fast Mover |
 | 🔥 | **[AOM](https://loopholelab.tech/coin/dd8QSnJz2bfDUQp6SHqRa4kXEhUkPJ2UWLF4Y6Cpump)** | 2026-12-18 12:19 | 141k | **8.6x** | Breakout Board |
 | 🔥 | **[Pikku](https://loopholelab.tech/coin/7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump)** | 2026-12-08 10:03 | 65k | **8.6x** | Breakout Board |
 | 🔥 | **[WHATX](https://loopholelab.tech/coin/jyvwyccgffV4eEJfh8guspNe3kjJ2npi1Ta42y1pump)** | 2026-12-23 16:13 | 114k | **8.6x** | Setup Forming |
 | 🔥 | **[e/opt](https://loopholelab.tech/coin/C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump)** | 2026-12-18 11:48 | 54k | **8.5x** | Breakout Board |
-| 🔥 | **[Punch](https://loopholelab.tech/coin/DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump)** | 2026-12-11 11:54 | 154k | **8.3x** | Breakout Board |
 
 ## 🎯 Which cards hit
 
@@ -55,8 +55,8 @@ Within 7 days of the call, by card type (types with 15 or more measured calls).
 
 | | Within 24 h | Within 7 days |
 |---|--:|--:|
-| Calls measured | 597 | 420 |
-| 🟢 Reached 2x | 20% | 33% |
+| Calls measured | 600 | 420 |
+| 🟢 Reached 2x | 21% | 33% |
 | 🔥 Reached 5x | 2% | 8% |
 | 🚀 Reached 10x | 0% | 1% |
 
@@ -66,8 +66,9 @@ Most calls don't run. These are small, young coins, and the system is built to f
 
 | | Coin | Called (UTC) | Market cap at call | Peak 24 h | Peak 7 d | Card |
 |:-:|---|---|--:|--:|--:|---|
+| ⚪ | [8VEGGA](https://loopholelab.tech/coin/8VEGGAhtjYReSuUph52Ssr3GPXeTFT5LwH3EdfyutgJr) | 2026-12-27 15:57 | 181k | 1.9x | running | Fast Mover |
 | ⚪ | [Gu7e5P](https://loopholelab.tech/coin/Gu7e5Po7Yq3fZaYbupMYt68f1FMuRYPkd6Lpc1zNJcoc) | 2026-12-27 15:05 | 57k | 1.0x | running | Fast Mover |
-| ⚪ | [HP](https://loopholelab.tech/coin/2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump) | 2026-12-27 14:36 | 72k | 1.1x | running | Breakout Board |
+| 🟢 | [HP](https://loopholelab.tech/coin/2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump) | 2026-12-27 14:36 | 80k | 2.3x | running | Breakout Board |
 | ⚪ | [INSTAR](https://loopholelab.tech/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | 2026-12-27 14:16 | 469k | 1.1x | running | Ladder |
 | ⚪ | [RATTLESNAKE](https://loopholelab.tech/coin/BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump) | 2026-12-27 14:14 | 250k | 1.0x | running | Setup Armed |
 | ⚪ | [SLUSH](https://loopholelab.tech/coin/HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump) | 2026-12-27 14:13 | 205k | 1.0x | running | Breakout Board |
@@ -87,7 +88,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | 🟢 | [TESTNET](https://loopholelab.tech/coin/DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump) | 2026-12-27 08:39 | 62k | 2.5x | running | Late Card |
 | ⚪ | [BUNKER](https://loopholelab.tech/coin/84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump) | 2026-12-27 06:59 | 346k | 1.3x | running | Signal |
 | ⚪ | [1SOL](https://loopholelab.tech/coin/77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump) | 2026-12-27 05:56 | 121k | 1.2x | running | Fast Mover |
-| ⚪ | [ROOTBIT](https://loopholelab.tech/coin/EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby) | 2026-12-27 05:47 | 125k | 1.2x | running | Setup Forming |
+| ⚪ | [ROOTBIT](https://loopholelab.tech/coin/EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby) | 2026-12-27 05:47 | 125k | 1.0x | running | Setup Forming |
 | ⚪ | [HUSS](https://loopholelab.tech/coin/3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump) | 2026-12-27 05:38 | 254k | 1.3x | running | A+ Breakout |
 | 🟢 | [PRECIOUS](https://loopholelab.tech/coin/svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump) | 2026-12-27 05:35 | 3.17M | 2.8x | running | Ladder |
 | ⚪ | [MANLETS](https://loopholelab.tech/coin/GZjEvTYqkYjCEHqFiv4qRkq35GxnMBhYTx4FALhfkzHn) | 2026-12-27 05:30 | 186k | 1.0x | running | Breakout Board |
@@ -105,7 +106,6 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | ⚪ | [1](https://loopholelab.tech/coin/GMvCfcZg8YvkkQmwDaAzCtHDrrEtgE74nQpQ7xNabonk) | 2026-12-26 22:05 | 281k | 1.2x | running | Volume Wake |
 | ⚪ | [BABOON](https://loopholelab.tech/coin/B8bkqfwkisTKcEQHpVZp5YeH5Wii2GWzjRiK4f7Cpump) | 2026-12-26 22:03 | 242k | 1.2x | running | A+ Breakout |
 | ⚪ | [1SOL](https://loopholelab.tech/coin/2FNxHLL1zboxtkWLukw7iDvTQZkuRNphKt3zKGk4pump) | 2026-12-26 21:52 | 400k | 1.1x | running | Fast Mover |
-| ⚪ | [BBLX](https://loopholelab.tech/coin/FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump) | 2026-12-26 21:28 | 125k | 1.2x | running | Fast Mover |
 
 ---
 
@@ -114,7 +114,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 - **A call** is the first Tracker card for a coin in 24 hours.
 - **Market cap at call** is the price at the moment the card went out, checked against the number printed on the card. A call is left out only when the two don't match.
 - **Peak** is the highest candle after the call, as a multiple of the market cap at the call. Real exits land below the peak.
-- 195 of 854 calls couldn't be measured that way and are not counted.
+- 197 of 857 calls couldn't be measured that way and are not counted.
 
 🚀 10x or more · 🔥 5x or more · 🟢 2x or more
 
