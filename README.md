@@ -11,7 +11,7 @@ No edits after the fact, no cherry picking: the full list is in [calls.csv](call
 
 🏆 Best call so far: **PRECIOUS**, called at 567k, peaked at **15.7x**
 
-<sub>2026-11-22 to 2026-12-27 · times in UTC · updated 2026-12-27 23:17 UTC</sub>
+<sub>2026-11-22 to 2026-12-27 · times in UTC · updated 2026-12-28 00:17 UTC</sub>
 
 </div>
 
@@ -46,8 +46,8 @@ Within 7 days of the call, by card type (types with 15 or more measured calls).
 | Card | Calls | 2x | 5x | 10x | 5x rate |
 |---|--:|--:|--:|--:|---|
 | **Brewing** | 51 | 29% | 14% | 2% | `██████░░░░░░░░░░░░░░` |
-| **Breakout Board** | 188 | 31% | 9% | 2% | `████░░░░░░░░░░░░░░░░` |
 | **Early Move** | 24 | 46% | 8% | 4% | `███░░░░░░░░░░░░░░░░░` |
+| **Breakout Board** | 189 | 31% | 8% | 2% | `███░░░░░░░░░░░░░░░░░` |
 | **Runner** | 20 | 35% | 5% | 0% | `██░░░░░░░░░░░░░░░░░░` |
 | **Fast Mover** | 37 | 27% | 3% | 0% | `█░░░░░░░░░░░░░░░░░░░` |
 
@@ -55,7 +55,7 @@ Within 7 days of the call, by card type (types with 15 or more measured calls).
 
 | | Within 24 h | Within 7 days |
 |---|--:|--:|
-| Calls measured | 623 | 423 |
+| Calls measured | 627 | 426 |
 | 🟢 Reached 2x | 20% | 33% |
 | 🔥 Reached 5x | 2% | 8% |
 | 🚀 Reached 10x | 0% | 1% |
@@ -82,7 +82,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | 🟢 | [LEAN](https://loopholelab.tech/coin/B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111) | 2026-12-27 10:35 | 353k | 2.1x | running | Breakout Board |
 | ⚪ | [mewzilla](https://loopholelab.tech/coin/4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump) | 2026-12-27 10:32 | 55k | 1.2x | running | Fast Mover |
 | ⚪ | [USFF](https://loopholelab.tech/coin/BSZzR22nTfhU3c1kd8eLCVrLoyuEqaYSkyQNSXoLpump) | 2026-12-27 10:28 | 2.41M | 1.4x | running | A+ Breakout |
-| 🟢 | [Hedwig](https://loopholelab.tech/coin/Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump) | 2026-12-27 10:14 | 388k | 1.0x | running | Fast Mover |
+| 🟢 | [Hedwig](https://loopholelab.tech/coin/Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump) | 2026-12-27 10:14 | 388k | 2.4x | running | Fast Mover |
 | 🟢 | [3DDAMIEN](https://loopholelab.tech/coin/7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump) | 2026-12-27 10:10 | 34k | 2.6x | running | Fast Mover |
 | ⚪ | [HFHZyR](https://loopholelab.tech/coin/HFHZyRPJLwe8G7qhJfUeAcEbCrsdSKf4KiwXn6uMpump) | 2026-12-27 09:59 | 171k | 1.3x | running | Fast Mover |
 | ⚪ | [E](https://loopholelab.tech/coin/QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump) | 2026-12-27 09:34 | 860k | 1.4x | running | Breakout Board |
