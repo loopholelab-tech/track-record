@@ -7,11 +7,11 @@
 Every coin our system calls in its Tracker channel. The time, the market cap at the call, and what happened next.
 No edits after the fact, no cherry picking: the full list is in [calls.csv](calls.csv).
 
-**664 calls** · **204 hit 2x** · **43 hit 5x** · **10 hit 10x**
+**664 calls** · **206 hit 2x** · **44 hit 5x** · **10 hit 10x**
 
 🏆 Best call so far: **PRECIOUS**, called at 567k, peaked at **15.7x**
 
-<sub>2026-11-22 to 2026-12-27 · times in UTC · updated 2026-12-28 01:17 UTC</sub>
+<sub>2026-11-22 to 2026-12-27 · times in UTC · updated 2026-12-28 02:17 UTC</sub>
 
 </div>
 
@@ -48,17 +48,18 @@ Within 7 days of the call, by card type (types with 15 or more measured calls).
 | **Brewing** | 51 | 29% | 14% | 2% | `██████░░░░░░░░░░░░░░` |
 | **A+ Breakout** | 15 | 33% | 13% | 0% | `█████░░░░░░░░░░░░░░░` |
 | **Early Move** | 24 | 46% | 8% | 4% | `███░░░░░░░░░░░░░░░░░` |
-| **Breakout Board** | 189 | 31% | 8% | 2% | `███░░░░░░░░░░░░░░░░░` |
-| **Runner** | 20 | 35% | 5% | 0% | `██░░░░░░░░░░░░░░░░░░` |
+| **Breakout Board** | 190 | 31% | 8% | 2% | `███░░░░░░░░░░░░░░░░░` |
+| **Runner** | 21 | 38% | 5% | 0% | `██░░░░░░░░░░░░░░░░░░` |
 | **Fast Mover** | 37 | 27% | 3% | 0% | `█░░░░░░░░░░░░░░░░░░░` |
+| **Setup Armed** | 15 | 27% | 0% | 0% | `░░░░░░░░░░░░░░░░░░░░` |
 
 ## 📊 Every call, no filter
 
 | | Within 24 h | Within 7 days |
 |---|--:|--:|
-| Calls measured | 632 | 430 |
-| 🟢 Reached 2x | 20% | 33% |
-| 🔥 Reached 5x | 2% | 7% |
+| Calls measured | 633 | 434 |
+| 🟢 Reached 2x | 21% | 33% |
+| 🔥 Reached 5x | 2% | 8% |
 | 🚀 Reached 10x | 0% | 1% |
 
 Most calls don't run. These are small, young coins, and the system is built to find the few that do.
@@ -85,8 +86,8 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | ⚪ | [USFF](https://loopholelab.tech/coin/BSZzR22nTfhU3c1kd8eLCVrLoyuEqaYSkyQNSXoLpump) | 2026-12-27 10:28 | 2.41M | 1.4x | running | A+ Breakout |
 | 🟢 | [Hedwig](https://loopholelab.tech/coin/Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump) | 2026-12-27 10:14 | 388k | 2.4x | running | Fast Mover |
 | 🟢 | [3DDAMIEN](https://loopholelab.tech/coin/7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump) | 2026-12-27 10:10 | 34k | 2.6x | running | Fast Mover |
-| ⚪ | [HFHZyR](https://loopholelab.tech/coin/HFHZyRPJLwe8G7qhJfUeAcEbCrsdSKf4KiwXn6uMpump) | 2026-12-27 09:59 | 171k | 1.0x | running | Fast Mover |
-| ⚪ | [E](https://loopholelab.tech/coin/QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump) | 2026-12-27 09:34 | 860k | 1.0x | running | Breakout Board |
+| ⚪ | [HFHZyR](https://loopholelab.tech/coin/HFHZyRPJLwe8G7qhJfUeAcEbCrsdSKf4KiwXn6uMpump) | 2026-12-27 09:59 | 171k | 1.3x | running | Fast Mover |
+| ⚪ | [E](https://loopholelab.tech/coin/QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump) | 2026-12-27 09:34 | 860k | 1.4x | running | Breakout Board |
 | ⚪ | [QI](https://loopholelab.tech/coin/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ) | 2026-12-27 09:22 | 555k | 1.5x | running | Setup Armed |
 | ⚪ | [LEAN](https://loopholelab.tech/coin/8Lb4r1YMCY7pJU18WAENpH67U6DB5JeGqmyayWXCpump) | 2026-12-27 08:56 | 359k | 1.5x | running | Fast Mover |
 | 🟢 | [DINO](https://loopholelab.tech/coin/2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R) | 2026-12-27 08:42 | 84k | 2.1x | running | Signal |
@@ -105,7 +106,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | 🚀 | [Snape](https://loopholelab.tech/coin/4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump) | 2026-12-26 23:34 | 38k | 12.5x | running | Fast Mover |
 | 🟢 | [OpiumBird](https://loopholelab.tech/coin/HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR) | 2026-12-26 23:17 | 736k | 2.0x | running | A+ Breakout |
 | ⚪ | [FOLD](https://loopholelab.tech/coin/E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump) | 2026-12-26 22:21 | 133k | 1.1x | running | Breakout Board |
-| ⚪ | [F4qNi7](https://loopholelab.tech/coin/F4qNi7GcPvzkccyYkCajqdE94A82npNhqequtqsQpump) | 2026-12-26 22:20 | 61k | 1.0x | running | Volume Wake |
+| ⚪ | [F4qNi7](https://loopholelab.tech/coin/F4qNi7GcPvzkccyYkCajqdE94A82npNhqequtqsQpump) | 2026-12-26 22:20 | 61k | 1.1x | running | Volume Wake |
 | ⚪ | [ZANT](https://loopholelab.tech/coin/dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump) | 2026-12-26 22:20 | 771k | 1.4x | running | Runner |
 
 ---
