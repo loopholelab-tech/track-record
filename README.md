@@ -7,11 +7,11 @@
 Every coin our system calls in its Tracker channel. The time, the market cap at the call, and what happened next.
 No edits after the fact, no cherry picking: the full list is in [calls.csv](calls.csv).
 
-**690 calls** · **210 hit 2x** · **43 hit 5x** · **10 hit 10x**
+**690 calls** · **212 hit 2x** · **45 hit 5x** · **10 hit 10x**
 
 🏆 Best call so far: **Snape**, called at 38k, peaked at **26.7x**
 
-<sub>2026-11-22 to 2026-12-28 · times in UTC · updated 2026-12-28 18:17 UTC</sub>
+<sub>2026-11-22 to 2026-12-28 · times in UTC · updated 2026-12-28 19:17 UTC</sub>
 
 </div>
 
@@ -89,7 +89,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | ⚪ | [WHATX](https://loopholelab.tech/coin/q426zwYDZKX3gDpCY1yGWZUM5a3yHgw1kUt15Rcpump) | 2026-12-28 08:54 | 180k | 1.5x | running | Fast Mover |
 | ⚪ | [FAFO](https://loopholelab.tech/coin/BP8RUdhLKBL2vgVXc3n7oTSZKWaQVbD8S6QcPaMVBAPo) | 2026-12-28 07:37 | 260k | 1.0x | running | A+ Breakout |
 | ⚪ | [PIE](https://loopholelab.tech/coin/aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory) | 2026-12-28 07:28 | 601k | 1.0x | running | Setup Forming |
-| ⚪ | [CUBA](https://loopholelab.tech/coin/27T4BetBEXjxfqeUb7WWcCz8rKPUJuxNu2CGzApPpump) | 2026-12-28 07:15 | 302k | 1.0x | running | Setup Triggered |
+| ⚪ | [CUBA](https://loopholelab.tech/coin/27T4BetBEXjxfqeUb7WWcCz8rKPUJuxNu2CGzApPpump) | 2026-12-28 07:15 | 302k | 1.9x | running | Setup Triggered |
 | ⚪ | [BATON](https://loopholelab.tech/coin/Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump) | 2026-12-28 06:31 | 4.91M | 1.3x | running | Fast Mover |
 | ⚪ | [MOOVEON](https://loopholelab.tech/coin/JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump) | 2026-12-28 06:05 | 1.34M | 1.2x | running | Base Break |
 | ⚪ | [JTVO](https://loopholelab.tech/coin/9VY2rDbtsBmTsBxoRF8hWSEUKGqnoQoe9V6W3JnjNgfm) | 2026-12-28 06:03 | 252k | 1.3x | running | A+ Breakout |
