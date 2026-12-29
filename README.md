@@ -7,11 +7,11 @@
 Every coin our system calls in its Tracker channel. The time, the market cap at the call, and what happened next.
 No edits after the fact, no cherry picking: the full list is in [calls.csv](calls.csv).
 
-**707 calls** · **217 hit 2x** · **45 hit 5x** · **11 hit 10x**
+**707 calls** · **218 hit 2x** · **46 hit 5x** · **11 hit 10x**
 
 🏆 Best call so far: **BITDOG**, called at 2k, peaked at **79.7x**
 
-<sub>2026-11-22 to 2026-12-28 · times in UTC · updated 2026-12-29 02:17 UTC</sub>
+<sub>2026-11-22 to 2026-12-28 · times in UTC · updated 2026-12-29 03:17 UTC</sub>
 
 </div>
 
@@ -59,7 +59,7 @@ Within 7 days of the call, by card type (types with 15 or more measured calls).
 | | Within 24 h | Within 7 days |
 |---|--:|--:|
 | Calls measured | 664 | 474 |
-| 🟢 Reached 2x | 20% | 32% |
+| 🟢 Reached 2x | 21% | 32% |
 | 🔥 Reached 5x | 2% | 7% |
 | 🚀 Reached 10x | 0% | 1% |
 
@@ -74,7 +74,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | ⚪ | [RUSHPAD](https://loopholelab.tech/coin/F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE) | 2026-12-28 23:00 | 277k | 1.4x | running | Runner |
 | ⚪ | [Impeach](https://loopholelab.tech/coin/F2xQeTCTqnczXxXQaBWAfDpUnpxn4wQHRPSqvUYJpump) | 2026-12-28 22:41 | 183k | 1.2x | running | Signal |
 | 🟢 | [warcoin](https://loopholelab.tech/coin/65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump) | 2026-12-28 22:34 | 1.07M | 2.7x | running | Runner |
-| ⚪ | [LAMPORT](https://loopholelab.tech/coin/D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun) | 2026-12-28 22:31 | 630k | 1.0x | running | Volume Wake |
+| ⚪ | [LAMPORT](https://loopholelab.tech/coin/D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun) | 2026-12-28 22:31 | 630k | 1.1x | running | Volume Wake |
 | ⚪ | [hello](https://loopholelab.tech/coin/2Lw9FQA1iAwg5Wo1NTh8GTs3zmVQc7XHGBbexqZgqtWJ) | 2026-12-28 22:15 | 30k | 1.1x | running | Volume Wake |
 | ⚪ | [Punch](https://loopholelab.tech/coin/DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump) | 2026-12-28 21:58 | 30k | 1.4x | running | Signal |
 | ⚪ | [ECASH2](https://loopholelab.tech/coin/CMNSJXFs6KuTJUazSBG8tgVUo4Yba1uDvQkScMpHhigh) | 2026-12-28 21:53 | 39k | 1.4x | running | Fast Mover |
@@ -83,7 +83,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | ⚪ | [Max](https://loopholelab.tech/coin/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh) | 2026-12-28 21:26 | 380k | 1.3x | running | Setup Armed |
 | ⚪ | [PEPE++](https://loopholelab.tech/coin/5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump) | 2026-12-28 21:15 | 17k | 1.1x | running | Volume Wake |
 | 🚀 | [BITDOG](https://loopholelab.tech/coin/38AxXeTf3bDKGVX49fE9bJMTnHTymRW5LbizPCEtEMqQ) | 2026-12-28 20:40 | 2k | 79.7x | running | Signal |
-| 🟢 | [AGI2027](https://loopholelab.tech/coin/NuLDxJhiP1jjiovqEchDnewomp6TT93RfdSdQszpump) | 2026-12-28 20:37 | 134k | 1.0x | running | Fast Mover |
+| 🟢 | [AGI2027](https://loopholelab.tech/coin/NuLDxJhiP1jjiovqEchDnewomp6TT93RfdSdQszpump) | 2026-12-28 20:37 | 134k | 3.4x | running | Fast Mover |
 | 🟢 | [Hero](https://loopholelab.tech/coin/Cm5BQL7hv12e7mkpHjbfgvL8Xh4CBbFP4C4BFHncageZ) | 2026-12-28 20:12 | 9k | 2.6x | running | Early Scan |
 | ⚪ | [Wow](https://loopholelab.tech/coin/4jPVfKpDNzZ9WrVrPoDBAGPsVcu8zbkN2WUw5GiCpump) | 2026-12-28 19:56 | 157k | 1.1x | running | Late Card |
 | ⚪ | [TRENCHES](https://loopholelab.tech/coin/HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ) | 2026-12-28 17:44 | 45k | 1.3x | running | Signal |
