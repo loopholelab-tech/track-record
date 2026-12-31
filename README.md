@@ -7,11 +7,11 @@
 Every coin our system calls in its Tracker channel. The time, the market cap at the call, and what happened next.
 No edits after the fact, no cherry picking: the full list is in [calls.csv](calls.csv).
 
-**817 calls** · **253 hit 2x** · **55 hit 5x** · **15 hit 10x**
+**822 calls** · **247 hit 2x** · **54 hit 5x** · **15 hit 10x**
 
 🏆 Best call so far: **BITDOG**, called at 2k, peaked at **79.7x**
 
-<sub>2026-11-22 to 2026-12-31 · times in UTC · updated 2026-12-31 20:17 UTC</sub>
+<sub>2026-11-22 to 2026-12-31 · times in UTC · updated 2026-12-31 21:17 UTC</sub>
 
 </div>
 
@@ -50,16 +50,16 @@ Within 7 days of the call, by card type (types with 15 or more measured calls).
 | **Setup Armed** | 20 | 30% | 10% | 5% | `████░░░░░░░░░░░░░░░░` |
 | **Early Move** | 26 | 42% | 8% | 4% | `███░░░░░░░░░░░░░░░░░` |
 | **Breakout Board** | 216 | 32% | 8% | 2% | `███░░░░░░░░░░░░░░░░░` |
-| **Ladder** | 36 | 11% | 6% | 3% | `██░░░░░░░░░░░░░░░░░░` |
 | **Runner** | 21 | 38% | 5% | 0% | `██░░░░░░░░░░░░░░░░░░` |
-| **Fast Mover** | 64 | 28% | 5% | 2% | `██░░░░░░░░░░░░░░░░░░` |
+| **Fast Mover** | 65 | 28% | 5% | 2% | `██░░░░░░░░░░░░░░░░░░` |
+| **Ladder** | 37 | 14% | 5% | 3% | `██░░░░░░░░░░░░░░░░░░` |
 
 ## 📊 Every call, no filter
 
 | | Within 24 h | Within 7 days |
 |---|--:|--:|
-| Calls measured | 777 | 545 |
-| 🟢 Reached 2x | 21% | 32% |
+| Calls measured | 780 | 547 |
+| 🟢 Reached 2x | 21% | 33% |
 | 🔥 Reached 5x | 2% | 8% |
 | 🚀 Reached 10x | 1% | 2% |
 
@@ -69,20 +69,25 @@ Most calls don't run. These are small, young coins, and the system is built to f
 
 | | Coin | Called (UTC) | Market cap at call | Peak 24 h | Peak 7 d | Card |
 |:-:|---|---|--:|--:|--:|---|
-| ⚪ | [LUNARIANS](https://loopholelab.tech/coin/HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump) | 2026-12-31 20:15 | 76k | 1.0x | running | Fast Mover |
-| ⚪ | [OPTIMUS](https://loopholelab.tech/coin/EBM6Qa4yJzpyS7xfJueYfMgELRJGWUeaqomWe47Jpump) | 2026-12-31 20:01 | 165k | 1.2x | running | Fast Mover |
+| ⚪ | [ROOTBIT](https://loopholelab.tech/coin/EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby) | 2026-12-31 21:05 | 52k | 1.1x | running | Fast Mover |
+| ⚪ | [Pyon](https://loopholelab.tech/coin/75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump) | 2026-12-31 21:00 | 77k | 1.1x | running | Fast Mover |
+| ⚪ | [2027](https://loopholelab.tech/coin/6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump) | 2026-12-31 20:58 | 317k | 1.0x | running | Fast Mover |
+| ⚪ | [LEANBOY](https://loopholelab.tech/coin/5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump) | 2026-12-31 20:50 | 916k | 1.2x | running | Fast Mover |
+| ⚪ | [GLORP](https://loopholelab.tech/coin/8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump) | 2026-12-31 20:25 | 205k | 1.0x | running | Setup Armed |
+| ⚪ | [LUNARIANS](https://loopholelab.tech/coin/HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump) | 2026-12-31 20:15 | 100k | 1.1x | running | Fast Mover |
+| ⚪ | [OPTIMUS](https://loopholelab.tech/coin/EBM6Qa4yJzpyS7xfJueYfMgELRJGWUeaqomWe47Jpump) | 2026-12-31 20:01 | 178k | 1.4x | running | Fast Mover |
 | ⚪ | [LEAN](https://loopholelab.tech/coin/B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111) | 2026-12-31 19:57 | 476k | 1.0x | running | Signal |
-| ⚪ | [가나디](https://loopholelab.tech/coin/4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump) | 2026-12-31 19:11 | 75k | 1.1x | running | Fast Mover |
+| ⚪ | [가나디](https://loopholelab.tech/coin/4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump) | 2026-12-31 19:11 | 73k | 1.2x | running | Fast Mover |
 | ⚪ | [SUZY](https://loopholelab.tech/coin/AUjM4bZpYBCSzsT4gLJUHfh61PJ4HnJXhCTenc15pump) | 2026-12-31 18:38 | 36k | 1.2x | running | Signal |
-| ⚪ | [XCOL](https://loopholelab.tech/coin/6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump) | 2026-12-31 18:15 | 661k | 1.0x | running | Ladder |
-| ⚪ | [ZSHIB](https://loopholelab.tech/coin/2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv) | 2026-12-31 17:49 | 268k | 1.1x | running | Signal |
+| ⚪ | [XCOL](https://loopholelab.tech/coin/6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump) | 2026-12-31 18:15 | 661k | 1.1x | running | Ladder |
+| ⚪ | [ZSHIB](https://loopholelab.tech/coin/2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv) | 2026-12-31 17:49 | 268k | 1.3x | running | Signal |
 | ⚪ | [JIMMY](https://loopholelab.tech/coin/38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump) | 2026-12-31 17:45 | 288k | 1.3x | running | Ladder |
 | ⚪ | [minecat](https://loopholelab.tech/coin/CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4) | 2026-12-31 17:15 | 77k | 1.3x | running | Ladder |
-| ⚪ | [TINFOIL](https://loopholelab.tech/coin/J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs) | 2026-12-31 16:08 | 452k | 1.4x | running | Signal |
+| ⚪ | [TINFOIL](https://loopholelab.tech/coin/J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs) | 2026-12-31 16:08 | 452k | 1.6x | running | Signal |
 | ⚪ | [durag](https://loopholelab.tech/coin/82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW) | 2026-12-31 16:07 | 45k | 2.0x | running | Fast Mover |
 | ⚪ | [Snape](https://loopholelab.tech/coin/4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump) | 2026-12-31 15:49 | 695k | 1.8x | running | Setup Armed |
-| ⚪ | [didi](https://loopholelab.tech/coin/9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump) | 2026-12-31 15:41 | 55k | 1.2x | running | Fast Mover |
-| ⚪ | [FORK](https://loopholelab.tech/coin/EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump) | 2026-12-31 14:56 | 2.08M | 1.2x | running | Ladder |
+| ⚪ | [didi](https://loopholelab.tech/coin/9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump) | 2026-12-31 15:41 | 55k | 1.0x | running | Fast Mover |
+| ⚪ | [FORK](https://loopholelab.tech/coin/EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump) | 2026-12-31 14:56 | 2.08M | 1.0x | running | Ladder |
 | ⚪ | [雷龙](https://loopholelab.tech/coin/6HQ9bozurogVTtj7k3My5e6dF2iER7rzRPB76mGM33aT) | 2026-12-31 14:35 | 81k | 1.0x | running | Early Scan |
 | ⚪ | [Punch](https://loopholelab.tech/coin/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | 2026-12-31 14:30 | 1.14M | 1.2x | running | Ladder |
 | ⚪ | [RYOSHI](https://loopholelab.tech/coin/DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump) | 2026-12-31 14:07 | 129k | 1.2x | running | Signal |
@@ -93,22 +98,17 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | ⚪ | [SATP](https://loopholelab.tech/coin/8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump) | 2026-12-31 12:44 | 98k | 1.4x | running | Fast Mover |
 | ⚪ | [BATON](https://loopholelab.tech/coin/Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump) | 2026-12-31 12:30 | 6.61M | 1.1x | running | Ladder |
 | ⚪ | [GOLDPHANT](https://loopholelab.tech/coin/qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump) | 2026-12-31 12:15 | 1.54M | 1.1x | running | Signal |
-| ⚪ | [PEPEF](https://loopholelab.tech/coin/4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump) | 2026-12-31 12:13 | 246k | 1.0x | running | Setup Triggered |
+| ⚪ | [PEPEF](https://loopholelab.tech/coin/4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump) | 2026-12-31 12:13 | 246k | 1.2x | running | Setup Triggered |
 | ⚪ | [SHARKI](https://loopholelab.tech/coin/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | 2026-12-31 12:05 | 403k | 1.3x | running | Ladder |
-| ⚪ | [Ajax](https://loopholelab.tech/coin/H9qKeikv2EuifXaMCWSFQSUvNHUu2dre9R3Gmz62mvjw) | 2026-12-31 11:16 | 173k | 1.2x | running | Ladder |
+| ⚪ | [Ajax](https://loopholelab.tech/coin/H9qKeikv2EuifXaMCWSFQSUvNHUu2dre9R3Gmz62mvjw) | 2026-12-31 11:16 | 173k | 1.3x | running | Ladder |
 | ⚪ | [LUCE](https://loopholelab.tech/coin/CBdCxKo9QavR9hfShgpEBG3zekorAeD7W1jfq2o3pump) | 2026-12-31 10:46 | 323k | 1.0x | running | Ladder |
 | ⚪ | [E](https://loopholelab.tech/coin/QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump) | 2026-12-31 10:22 | 1.46M | 1.3x | running | Fast Mover |
 | ⚪ | [WHATX](https://loopholelab.tech/coin/q426zwYDZKX3gDpCY1yGWZUM5a3yHgw1kUt15Rcpump) | 2026-12-31 10:18 | 130k | 1.6x | running | Fast Mover |
-| ⚪ | [MAXINE](https://loopholelab.tech/coin/FPmKgooWbMu2XUSrNPquzsxBTg7T8DeZ5ep5ucWRpump) | 2026-12-31 10:10 | 55k | 1.1x | running | Fast Mover |
+| ⚪ | [MAXINE](https://loopholelab.tech/coin/FPmKgooWbMu2XUSrNPquzsxBTg7T8DeZ5ep5ucWRpump) | 2026-12-31 10:10 | 55k | 1.0x | running | Fast Mover |
 | 🟢 | [HUSS](https://loopholelab.tech/coin/3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump) | 2026-12-31 10:00 | 264k | 2.8x | running | Ladder |
 | 🟢 | [SIR](https://loopholelab.tech/coin/9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump) | 2026-12-31 08:55 | 285k | 2.7x | running | Ladder |
 | ⚪ | [BFCAM](https://loopholelab.tech/coin/WNftggSSoaeYkpA3E3yiGL8qJLYGSD7RzKWhd8kpump) | 2026-12-31 08:17 | 120k | 1.0x | running | Ladder |
 | ⚪ | [Pingu](https://loopholelab.tech/coin/7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump) | 2026-12-31 07:57 | 23k | 1.3x | running | Signal |
-| ⚪ | [OPENNEON](https://loopholelab.tech/coin/E3VtA56AVuYc24SXGbaAMHaGx8WWoScAzf3VWCC8swrm) | 2026-12-31 07:41 | 92k | 1.2x | running | Ladder |
-| ⚪ | [LOOKSMAX](https://loopholelab.tech/coin/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump) | 2026-12-30 20:33 | 194k | 1.6x | running | Signal |
-| ⚪ | [GLORP](https://loopholelab.tech/coin/8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump) | 2026-12-30 20:09 | 243k | 1.1x | running | Fast Mover |
-| 🟢 | [SOCK](https://loopholelab.tech/coin/AbyrW8X4dvGL1Yd81QZRqb8dqJvY3eG5ojS1rh55JruL) | 2026-12-30 19:39 | 33k | 1.9x | running | Signal |
-| ⚪ | [ORIGAMI](https://loopholelab.tech/coin/2aUh68kZn9CxLi4zhkBm9WEmGCAgZc7GrHX7y6tEmfun) | 2026-12-30 19:20 | 41k | 1.7x | running | Early Move |
 
 ---
 
@@ -117,7 +117,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 - **A call** is the first Tracker card for a coin in 24 hours.
 - **Market cap at call** is the price at the moment the card went out, checked against the number printed on the card. A call is left out only when the two don't match.
 - **Peak** is the highest candle after the call, as a multiple of the market cap at the call. Real exits land below the peak.
-- 245 of 1062 calls couldn't be measured that way and are not counted.
+- 245 of 1067 calls couldn't be measured that way and are not counted.
 
 🚀 10x or more · 🔥 5x or more · 🟢 2x or more
 
