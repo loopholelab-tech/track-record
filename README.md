@@ -7,11 +7,11 @@
 Every coin our system calls in its Tracker channel. The time, the market cap at the call, and what happened next.
 No edits after the fact, no cherry picking: the full list is in [calls.csv](calls.csv).
 
-**900 calls** · **278 hit 2x** · **59 hit 5x** · **17 hit 10x**
+**902 calls** · **274 hit 2x** · **58 hit 5x** · **16 hit 10x**
 
 🏆 Best call so far: **BITDOG**, called at 2k, peaked at **79.7x**
 
-<sub>2026-11-22 to 2027-01-02 · times in UTC · updated 2027-01-02 08:17 UTC</sub>
+<sub>2026-11-22 to 2027-01-02 · times in UTC · updated 2027-01-02 09:17 UTC</sub>
 
 </div>
 
@@ -33,11 +33,11 @@ The 15 biggest runs after the call.
 | 🚀 | **[Max](https://loopholelab.tech/coin/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh)** | 2026-12-28 21:26 | 380k | **12.6x** | Setup Armed |
 | 🚀 | **[ETCHY](https://loopholelab.tech/coin/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH)** | 2026-12-03 22:29 | 413k | **12.6x** | Breakout Board |
 | 🚀 | **[WHATX](https://loopholelab.tech/coin/jyvwyccgffV4eEJfh8guspNe3kjJ2npi1Ta42y1pump)** | 2026-12-21 07:55 | 79k | **12.4x** | Fast Mover |
-| 🚀 | **[DIABLO](https://loopholelab.tech/coin/A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump)** | 2027-01-01 12:33 | 65k | **12.3x** | Fast Mover |
 | 🚀 | **[P](https://loopholelab.tech/coin/7Kn92xBncvzp8FUrmZKFnEDd7wS3iLAugr5A8vWBpump)** | 2026-11-23 04:45 | 24k | **11.9x** | Early Move |
 | 🚀 | **[CLANKER](https://loopholelab.tech/coin/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY)** | 2026-12-17 09:35 | 118k | **11.5x** | Breakout Board |
 | 🚀 | **[MEOWCIA](https://loopholelab.tech/coin/rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump)** | 2026-12-23 15:52 | 1.13M | **11.3x** | Setup Armed |
 | 🚀 | **[CREATE](https://loopholelab.tech/coin/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump)** | 2027-01-01 19:56 | 47k | **10.8x** | Early Move |
+| 🚀 | **[BEIGHTS](https://loopholelab.tech/coin/8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump)** | 2026-12-14 18:53 | 246k | **10.7x** | Breakout Board |
 
 ## 🎯 Which cards hit
 
@@ -59,8 +59,8 @@ Within 7 days of the call, by card type (types with 15 or more measured calls).
 
 | | Within 24 h | Within 7 days |
 |---|--:|--:|
-| Calls measured | 832 | 578 |
-| 🟢 Reached 2x | 21% | 33% |
+| Calls measured | 835 | 578 |
+| 🟢 Reached 2x | 20% | 33% |
 | 🔥 Reached 5x | 2% | 7% |
 | 🚀 Reached 10x | 1% | 2% |
 
@@ -70,19 +70,21 @@ Most calls don't run. These are small, young coins, and the system is built to f
 
 | | Coin | Called (UTC) | Market cap at call | Peak 24 h | Peak 7 d | Card |
 |:-:|---|---|--:|--:|--:|---|
-| ⚪ | [가나디](https://loopholelab.tech/coin/4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump) | 2027-01-02 08:01 | 47k | 1.1x | running | Signal |
-| ⚪ | [AINN](https://loopholelab.tech/coin/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump) | 2027-01-02 08:00 | 2.24M | 1.1x | running | Fast Mover |
+| 🟢 | [SIP](https://loopholelab.tech/coin/j1niXfGLxkMgdgRiRwC14yf66GMeiDUYBQMchDeZ46c) | 2027-01-02 09:00 | 9k | 1.2x | running | Early Scan |
+| ⚪ | [UGR](https://loopholelab.tech/coin/Bgd9F2iRHfpfBod59JpCtSaitvKVbEqZ7gCszco84zX2) | 2027-01-02 08:21 | 206k | 1.0x | running | Early Scan |
+| ⚪ | [가나디](https://loopholelab.tech/coin/4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump) | 2027-01-02 08:01 | 49k | 1.2x | running | Signal |
+| ⚪ | [AINN](https://loopholelab.tech/coin/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump) | 2027-01-02 08:00 | 2.24M | 1.0x | running | Fast Mover |
 | 🟢 | [GROKBOY](https://loopholelab.tech/coin/3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump) | 2027-01-02 07:45 | 57k | 2.4x | running | Early Move |
 | ⚪ | [GOF](https://loopholelab.tech/coin/F5E3icw8W65JVm1r8bgYmZar9XsDsEFYtv58vqbgpump) | 2027-01-02 07:33 | 185k | 1.0x | running | Signal |
 | ⚪ | [xQc](https://loopholelab.tech/coin/57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump) | 2027-01-02 06:33 | 61k | 1.1x | running | Fast Mover |
-| ⚪ | [Willow](https://loopholelab.tech/coin/8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump) | 2027-01-02 06:00 | 332k | 1.3x | running | Fast Mover |
+| ⚪ | [Willow](https://loopholelab.tech/coin/8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump) | 2027-01-02 06:00 | 332k | 1.0x | running | Fast Mover |
 | ⚪ | [po](https://loopholelab.tech/coin/E8Y69HcRmim4QvrpUoGXxYijQVgQ5MEwUD5wmbtxpump) | 2027-01-02 04:24 | 191k | 1.1x | running | Setup Triggered |
 | 🟢 | [WI](https://loopholelab.tech/coin/Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump) | 2027-01-02 04:15 | 102k | 2.6x | running | Early Move |
 | ⚪ | [LiveWar](https://loopholelab.tech/coin/4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump) | 2027-01-02 04:00 | 360k | 1.8x | running | Early Move |
 | ⚪ | [CLOT](https://loopholelab.tech/coin/394T3cB35eT3Q1V6ofCzzXeQ6eYkwf3iMP9S3okjKb7K) | 2027-01-02 03:06 | 37k | 1.0x | running | Signal |
 | 🟢 | [POP](https://loopholelab.tech/coin/G7ZjqeRmfGKzauwxdoLLtSFrAKinkpGgFcPCXB1Wpump) | 2027-01-02 02:33 | 27k | 2.1x | running | Fast Mover |
 | 🟢 | [FFD](https://loopholelab.tech/coin/Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump) | 2027-01-02 02:05 | 28k | 2.5x | running | Fast Mover |
-| ⚪ | [FROQ](https://loopholelab.tech/coin/86W7KXoUNhnwDi9S2u3AKbF6cS57Eh9Z8UdCEQ5fpump) | 2027-01-02 02:05 | 30k | 1.5x | running | Early Move |
+| 🟢 | [FROQ](https://loopholelab.tech/coin/86W7KXoUNhnwDi9S2u3AKbF6cS57Eh9Z8UdCEQ5fpump) | 2027-01-02 02:05 | 30k | 1.5x | running | Early Move |
 | ⚪ | [SCRAP](https://loopholelab.tech/coin/BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump) | 2027-01-02 00:55 | 84k | 1.3x | running | Volume Wake |
 | ⚪ | [Impeach](https://loopholelab.tech/coin/F2xQeTCTqnczXxXQaBWAfDpUnpxn4wQHRPSqvUYJpump) | 2027-01-02 00:40 | 296k | 1.2x | running | Signal |
 | ⚪ | [AMD](https://loopholelab.tech/coin/HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump) | 2027-01-01 23:26 | 4.89M | 1.2x | running | Volume Wake |
@@ -95,7 +97,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | 🟢 | [TEDDY](https://loopholelab.tech/coin/GhvSB23cr5CdQ8uqrSDjL98RB6wsACxyyTZUPCm7pump) | 2027-01-01 21:13 | 28k | 2.4x | running | Early Scan |
 | ⚪ | [Max](https://loopholelab.tech/coin/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh) | 2027-01-01 21:12 | 2.42M | 1.3x | running | Fast Mover |
 | ⚪ | [XCOL](https://loopholelab.tech/coin/6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump) | 2027-01-01 20:56 | 709k | 1.5x | running | Setup Armed |
-| ⚪ | [KIRIGAMI](https://loopholelab.tech/coin/DqX4jJvvEYX7VPaPsh5iUUyju8MAFB5fg2NUy5V2mfun) | 2027-01-01 20:30 | 62k | 1.0x | running | Fast Mover |
+| ⚪ | [KIRIGAMI](https://loopholelab.tech/coin/DqX4jJvvEYX7VPaPsh5iUUyju8MAFB5fg2NUy5V2mfun) | 2027-01-01 20:30 | 62k | 1.1x | running | Fast Mover |
 | ⚪ | [ZSHIB](https://loopholelab.tech/coin/2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv) | 2027-01-01 20:20 | 273k | 1.0x | running | Quiet Coil |
 | ⚪ | [FART](https://loopholelab.tech/coin/6Cg2qiaDARcbgV9t2gtcE4oL4XC7TUjHjaP3g9rzy8hz) | 2027-01-01 20:07 | 22k | 1.0x | running | Fast Mover |
 | ⚪ | [PLAY](https://loopholelab.tech/coin/5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC) | 2027-01-01 20:05 | 362k | 1.2x | running | Ladder |
@@ -108,8 +110,6 @@ Most calls don't run. These are small, young coins, and the system is built to f
 | 🟢 | [KERMIT](https://loopholelab.tech/coin/F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW) | 2027-01-01 18:35 | 42k | 1.4x | running | Early Move |
 | ⚪ | [豆豆](https://loopholelab.tech/coin/kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump) | 2027-01-01 18:35 | 179k | 1.6x | running | Ladder |
 | ⚪ | [FLAPITO](https://loopholelab.tech/coin/7xbEjhSgKS1gv1CAhYFBsQ91Q7cpqTnj43gB8CmHpump) | 2027-01-01 18:33 | 41k | 1.3x | running | Fast Mover |
-| ⚪ | [JTVO](https://loopholelab.tech/coin/9VY2rDbtsBmTsBxoRF8hWSEUKGqnoQoe9V6W3JnjNgfm) | 2027-01-01 18:16 | 424k | 1.0x | running | Signal |
-| ⚪ | [SX3](https://loopholelab.tech/coin/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump) | 2027-01-01 18:05 | 199k | 1.4x | running | Fast Mover |
 
 ---
 
@@ -118,7 +118,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 - **A call** is the first Tracker card for a coin in 24 hours.
 - **Market cap at call** is the price at the moment the card went out, checked against the number printed on the card. A call is left out only when the two don't match.
 - **Peak** is the highest candle after the call, as a multiple of the market cap at the call. Real exits land below the peak.
-- 253 of 1153 calls couldn't be measured that way and are not counted.
+- 253 of 1155 calls couldn't be measured that way and are not counted.
 
 🚀 10x or more · 🔥 5x or more · 🟢 2x or more
 
