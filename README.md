@@ -7,11 +7,11 @@
 Every coin our system calls in its Tracker channel. The time, the market cap at the call, and what happened next.
 No edits after the fact, no cherry picking: the full list is in [calls.csv](calls.csv).
 
-**902 calls** · **274 hit 2x** · **59 hit 5x** · **16 hit 10x**
+**902 calls** · **280 hit 2x** · **60 hit 5x** · **17 hit 10x**
 
 🏆 Best call so far: **BITDOG**, called at 2k, peaked at **79.7x**
 
-<sub>2026-11-22 to 2027-01-02 · times in UTC · updated 2027-01-02 11:17 UTC</sub>
+<sub>2026-11-22 to 2027-01-02 · times in UTC · updated 2027-01-02 12:17 UTC</sub>
 
 </div>
 
@@ -24,6 +24,7 @@ The 15 biggest runs after the call.
 | | Coin | Called (UTC) | Market cap at call | Peak after the call | Card |
 |:-:|---|---|--:|--:|---|
 | 🚀 | **[BITDOG](https://loopholelab.tech/coin/38AxXeTf3bDKGVX49fE9bJMTnHTymRW5LbizPCEtEMqQ)** | 2026-12-28 20:40 | 2k | **79.7x** | Signal |
+| 🚀 | **[Snape](https://loopholelab.tech/coin/4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump)** | 2026-12-26 23:34 | 38k | **34.8x** | Fast Mover |
 | 🚀 | **[XCOL](https://loopholelab.tech/coin/6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump)** | 2026-12-29 05:33 | 48k | **21.9x** | Fast Mover |
 | 🚀 | **[WLCCC](https://loopholelab.tech/coin/hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump)** | 2026-12-27 15:46 | 71k | **19.6x** | Fast Mover |
 | 🚀 | **[Supertrump](https://loopholelab.tech/coin/Ck1sZxcmLT6o76SpmmFoJCxp2gxTEaW23VYMWoWfpump)** | 2026-12-29 19:56 | 12k | **18.8x** | Early Scan |
@@ -37,7 +38,6 @@ The 15 biggest runs after the call.
 | 🚀 | **[CLANKER](https://loopholelab.tech/coin/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY)** | 2026-12-17 09:35 | 118k | **11.5x** | Breakout Board |
 | 🚀 | **[MEOWCIA](https://loopholelab.tech/coin/rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump)** | 2026-12-23 15:52 | 1.13M | **11.3x** | Setup Armed |
 | 🚀 | **[CREATE](https://loopholelab.tech/coin/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump)** | 2027-01-01 19:56 | 47k | **10.8x** | Early Move |
-| 🚀 | **[BEIGHTS](https://loopholelab.tech/coin/8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump)** | 2026-12-14 18:53 | 246k | **10.7x** | Breakout Board |
 
 ## 🎯 Which cards hit
 
@@ -49,20 +49,20 @@ Within 7 days of the call, by card type (types with 15 or more measured calls).
 | **A+ Breakout** | 18 | 33% | 11% | 0% | `████░░░░░░░░░░░░░░░░` |
 | **Setup Armed** | 20 | 30% | 10% | 5% | `████░░░░░░░░░░░░░░░░` |
 | **Early Move** | 26 | 42% | 8% | 4% | `███░░░░░░░░░░░░░░░░░` |
-| **Breakout Board** | 228 | 32% | 8% | 2% | `███░░░░░░░░░░░░░░░░░` |
+| **Breakout Board** | 229 | 32% | 8% | 2% | `███░░░░░░░░░░░░░░░░░` |
 | **Setup Triggered** | 16 | 38% | 6% | 0% | `██░░░░░░░░░░░░░░░░░░` |
+| **Fast Mover** | 71 | 32% | 6% | 1% | `██░░░░░░░░░░░░░░░░░░` |
 | **Runner** | 21 | 38% | 5% | 0% | `██░░░░░░░░░░░░░░░░░░` |
-| **Fast Mover** | 70 | 31% | 4% | 1% | `██░░░░░░░░░░░░░░░░░░` |
 | **Ladder** | 45 | 18% | 4% | 2% | `██░░░░░░░░░░░░░░░░░░` |
 
 ## 📊 Every call, no filter
 
 | | Within 24 h | Within 7 days |
 |---|--:|--:|
-| Calls measured | 839 | 580 |
-| 🟢 Reached 2x | 20% | 33% |
-| 🔥 Reached 5x | 2% | 7% |
-| 🚀 Reached 10x | 0% | 2% |
+| Calls measured | 840 | 582 |
+| 🟢 Reached 2x | 21% | 33% |
+| 🔥 Reached 5x | 2% | 8% |
+| 🚀 Reached 10x | 1% | 2% |
 
 Most calls don't run. These are small, young coins, and the system is built to find the few that do.
 
@@ -118,7 +118,7 @@ Most calls don't run. These are small, young coins, and the system is built to f
 - **A call** is the first Tracker card for a coin in 24 hours.
 - **Market cap at call** is the price at the moment the card went out, checked against the number printed on the card. A call is left out only when the two don't match.
 - **Peak** is the highest candle after the call, as a multiple of the market cap at the call. Real exits land below the peak.
-- 253 of 1155 calls couldn't be measured that way and are not counted.
+- 256 of 1158 calls couldn't be measured that way and are not counted.
 
 🚀 10x or more · 🔥 5x or more · 🟢 2x or more
 
